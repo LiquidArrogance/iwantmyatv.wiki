@@ -19,6 +19,6 @@
 
 # Parts Links  
 
-**[ATVs](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#atvs)**
-**[Low Voltage](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#low-voltage)**
-**[Tools](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#tools)**
+**[ATVs](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#atvs)**  
+**[Low Voltage](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#low-voltage)**  
+**[Tools](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#tools)**  
