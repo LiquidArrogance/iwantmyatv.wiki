@@ -19,4 +19,4 @@
 
 # Parts Links  
 
-**Parts**
+**[Parts](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts)**
