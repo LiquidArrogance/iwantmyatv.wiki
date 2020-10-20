@@ -1,18 +1,18 @@
 # Progression
 
-**April 2020**
-**June 2020**
-**July 2020**
+**April 2020**  
+**June 2020**  
+**July 2020**  
 
 # Wins
-**Dedicated 5v power supply**
-**Fused distribution block**
-**DIY Wood x96 Mini Tray**
-**Multi-use PCB Tray**
-**Numato relay board**
+**Dedicated 5v power supply**  
+**Fused distribution block**  
+**DIY Wood x96 Mini Tray**  
+**Multi-use PCB Tray**  
+**Numato relay board**  
 
 
 # Fails
 
-**Alarm Panel Power Distribution**
-**ZFC39 PWM Fan Controller**
+**Alarm Panel Power Distribution**  
+**ZFC39 PWM Fan Controller**  
