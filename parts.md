@@ -29,7 +29,7 @@ I don't understand why so many people are so scared of running their own power c
 [22-16 AWG Fork Connectors](https://www.amazon.com/gp/product/B018Z8D57S) - I use these to connect to the fuse block.  Not critical as you can use bare wire but this is cleaner and arguably safer.  You'll need a basic crimp tool to use these properly and if you strip your wires correctly you won't need heat shrink.    
 
 
-## ATVs
+## Tools
 
 Assuming you're not already into electronics tinkering and don't have these things, then if you plan to do anything similar to my setup then these are the tools I definitely wouldn't skimp on nor try and go without. 
 
