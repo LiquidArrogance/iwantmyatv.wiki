@@ -20,7 +20,8 @@ I don't understand why so many people are so scared of running their own power c
 
 [2.1x5.5mm Barrel Connectors](http://ebay.com/itm/5-100-Pcs-Male-Female-2-1x5-5mm-DC-Power-Plug-Jack-Adapter-Connector-for-CCTV/192231921189) - Fits x96 Mini & TX96.  Does not fit U2C (I soldered on my own female connectors to those so I could have the same standard across the board).
 
-[18 Gauge Hookup Wire](https://www.amazon.com/gp/product/B07CKX23ZT) - It's what I used (for distribution block to barrel connector). 200ft is **A LOT**.  Get what you need or get something similar. Not critical.  Obviously you'll want to use thicker gauge wire to go from the PSU to the distribution block.  I used some 12 gauge that I already had on hand. 
+[22 Gauge Hookup Wire](https://www.amazon.com/gp/product/B07CKX23ZT) - It's what I used (for distribution block to barrel connector). 200ft is **A LOT**.  Get what you need or get something similar. Not critical.  Originally I used 18ga for the hookup wire but though it was overkill and switched to this. 
+ Voltage drop hasn't seemed to be an issue even with ~40" runs.  Obviously you'll want to use thicker gauge wire to go from the PSU to the distribution block.  I used some 12 gauge that I already had on hand. 
 
 [Fused Distribution Block](https://www.amazon.com/gp/product/B0891X8L69) - Easiest / safest way to run this many devices to one power supply is a distribution block.  Might as well play it safe and go fused if you're going to go to all the trouble.  I like these because they have a dedicated ground bus in addition to the positive bus.  12 fuses per block, so rounds out nicely to a 60A PSU w/ three outputs -- one output to each distribution block.  I used some 12 gauge wire that I already had on hand to connect PSU to fuse block. 
 
