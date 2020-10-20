@@ -1,6 +1,6 @@
 # Money for Nothing and IV Checks for Free: I Want my ATV
 
-I started this wee hovel to document the progression of my [https://github.com/Map-A-Droid/MAD](Map-A-Droid ATV) ATV build.  
+I started this wee hovel to document the progression of my [https://github.com/Map-A-Droid/MAD](https://github.com/Map-A-Droid/MAD) ATV build.  
 
 Shout out to Beavis' [PimpMyATV](https://github.com/madBeavis/PimpMyAtv) for the inspiration and for all of the help along the way.
 
