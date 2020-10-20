@@ -16,7 +16,7 @@ Going to do my best to keep a running list of parts I've used w/ links perhaps w
 
 I don't understand why so many people are so scared of running their own power connectors.  You see peoples' builds where they ardently refuse to run setups like this because it's "unsafe" . . . and then they post pictures of their seven cheap-as-dirt, daisy chained AC strips stacked on top of each other on the floor of their office with 46 factory wall warts tangled up in the mix.  What?!  That's a helluva lot more high-voltage points of failure than one well-designed DC power supply!
 
-[MEAN WELL MHS-012](https://www.mouser.com/ProductDetail/MEAN-WELL/MHS-012?qs=%2Fha2pyFaduhxgI%2FvQFsQJCM5%2FwEor5qn65s5qx7jpCq1Jk6u%2FNFcVA%3D%3D) - Used to mount the power supply.  Four per power supply.  You'll also want four M4x6 screws to attache each bracket to the PSU.  You can get them in kits but way overpriced compared to mouser and just getting some screws if you don't have already have them.  
+[MEAN WELL MHS-012](https://www.mouser.com/ProductDetail/MEAN-WELL/MHS-012?qs=%2Fha2pyFaduhxgI%2FvQFsQJCM5%2FwEor5qn65s5qx7jpCq1Jk6u%2FNFcVA%3D%3D) - Used to mount the power supply.  Four per power supply.  You'll also want four M4x6 screws to attace each bracket to the PSU.  You can get them in kits but way overpriced compared to mouser and just getting some screws if you don't have already have them.  
 
 [2.1x5.5mm Barrel Connectors](http://ebay.com/itm/5-100-Pcs-Male-Female-2-1x5-5mm-DC-Power-Plug-Jack-Adapter-Connector-for-CCTV/192231921189) - Fits x96 Mini & TX96.  Does not fit U2C (I soldered on my own female connectors to those so I could have the same standard across the board).
 
