@@ -4,7 +4,7 @@ I started this wee hovel to document the progression of my [Map-A-Droid](https:/
 
 Shout out to Beavis' [PimpMyATV](https://github.com/madBeavis/PimpMyAtv) for the inspiration and for all of the help along the way.
 
-## Please use the side bar for navigation -->
+### Please use the side bar for navigation -->
 
 ## The current build as of 10/20/20
 
