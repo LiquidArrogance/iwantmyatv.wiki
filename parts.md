@@ -12,11 +12,11 @@ Going to do my best to keep a running list of parts I've used w/ links perhaps w
 
 ## Low Voltage
 
-[Mean Well 5v Power Supply](https://www.amazon.com/gp/product/B0131V9TG0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)  I went with 60A because I knew I wanted to run a lot of devices.  I run 32 on each power supply.  
+[Mean Well 5v Power Supply](https://www.amazon.com/gp/product/B0131V9TG0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)  I went with 60A because I knew I wanted to run a lot of devices.  I run 32 on each power supply.  It's been demonstrated that (at least for the TX9S) that even those shipping with 12v wall warts actually step that 12v down to 5v to run on ... so they all run quite happily on 5v. 
 
 I don't understand why so many people are so scared of running their own power connectors.  You see peoples' builds where they ardently refuse to run setups like this because it's "unsafe" . . . and then they post pictures of their seven cheap-as-dirt, daisy chained AC strips stacked on top of each other on the floor of their office with 46 factory wall warts tangled up in the mix.  What?!  That's a helluva lot more high-voltage points of failure than one well-designed DC power supply!
 
-[MEAN WELL MHS-012](https://www.mouser.com/ProductDetail/MEAN-WELL/MHS-012?qs=%2Fha2pyFaduhxgI%2FvQFsQJCM5%2FwEor5qn65s5qx7jpCq1Jk6u%2FNFcVA%3D%3D) - Used to mount the power supply.  Four per power supply.  You'll also want four M4x6 screws to attace each bracket to the PSU.  You can get them in kits but way overpriced compared to mouser and just getting some screws if you don't have already have them.  
+[MEAN WELL MHS-012](https://www.mouser.com/ProductDetail/MEAN-WELL/MHS-012?qs=%2Fha2pyFaduhxgI%2FvQFsQJCM5%2FwEor5qn65s5qx7jpCq1Jk6u%2FNFcVA%3D%3D) - Used to mount the power supply.  Four per power supply.  You'll also want four M4x6 screws to attach each bracket to the PSU.  You can get them in kits but way overpriced compared to mouser and just getting some screws if you don't have already have them.  
 
 [2.1x5.5mm Barrel Connectors](http://ebay.com/itm/5-100-Pcs-Male-Female-2-1x5-5mm-DC-Power-Plug-Jack-Adapter-Connector-for-CCTV/192231921189) - Fits x96 Mini & TX96.  Does not fit U2C (I soldered on my own female connectors to those so I could have the same standard across the board).
 
