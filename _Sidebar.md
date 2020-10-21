@@ -25,5 +25,5 @@
 
 **[ATVs](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#atvs)**  
 **[Low Voltage](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#low-voltage)**  
-**[Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)**  
+**[Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#fans)**  
 **[Tools](https://github.com/LiquidArrogance/iwantmyatv/wiki/parts#tools)**  
