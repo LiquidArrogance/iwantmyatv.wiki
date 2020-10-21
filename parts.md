@@ -35,6 +35,8 @@ I don't understand why so many people are so scared of running their own power c
 
 [2020 Corner Bracket for 20mm Aluminum Extrusion Size 20x20x17mm](https://www.amazon.com/gp/product/B01L698QOU) - My budget solution for fan mounting.  See [Cabinet Build Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans).
 
+[PWM Controller](https://www.ebay.com/itm/PWM-4-Wire-Fan-Temperature-Controller-Speed-Governor-for-PC-Fan-Alarm-Display/392973117923) - Haven't seen it on Amazon.  Can find it on ebay and [Ali](https://www.aliexpress.com/item/33007993387.html).
+
 ## Tools
 
 Assuming you're not already into electronics tinkering and don't have these things, then if you plan to do anything similar to my setup then these are the tools I definitely wouldn't skimp on nor try and go without. 
