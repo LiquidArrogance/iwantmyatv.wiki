@@ -4,6 +4,10 @@
 **June 2020**  
 **July 2020**  
 
+# Cabinet Build
+
+**[Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)**  
+
 # Wins
 **Dedicated 5v power supply**  
 **Fused distribution block**  
