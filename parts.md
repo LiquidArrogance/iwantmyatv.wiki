@@ -29,6 +29,11 @@ I don't understand why so many people are so scared of running their own power c
 
 [22-16 AWG Fork Connectors](https://www.amazon.com/gp/product/B018Z8D57S) - I use these to connect to the fuse block.  Not critical as you can use bare wire but this is cleaner and arguably safer.  You'll need a basic crimp tool to use these properly and if you strip your wires correctly you won't need heat shrink.    
 
+## Fans
+
+[Arctic P12 PWM PST CO](https://www.amazon.com/ARCTIC-ACFAN00121A-P12-PWM-Pressure-Optimized/dp/B07GSRRHZT/) - PWM meant to be used w/ PWM controller which among other things allows for very low speeds.  Arctic is a favorite no-nonsense budget option. Yes, these fans are pressure optimized but they move enough air and I'm using enough of them that I don't think it matters. Avoid the 'FST' models -- tempting because they're cheaper but the motors are not as good. Arctic's 'PST' inclusion on their PWM fans is nice (in a nutshell they're pre-wired for daisy-chaining which is exactly what I needed). I opted for the CO (continuous operation) models which use bearings meant to be operated... well.. continuously.
+
+[2020 Corner Bracket for 20mm Aluminum Extrusion Size 20x20x17mm](https://www.amazon.com/gp/product/B01L698QOU) - My budget solution for fan mounting.  See [Cabinet Build Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans).
 
 ## Tools
 
