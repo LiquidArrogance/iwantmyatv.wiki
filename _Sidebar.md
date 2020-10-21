@@ -20,7 +20,7 @@
 # Fails
 
 **[Alarm Panel Power Distribution](https://github.com/LiquidArrogance/iwantmyatv/wiki/alarm_panel)**  
-**ZFC39 PWM Fan Controller**  
+**[ZFC39 PWM Fan Controller](https://github.com/LiquidArrogance/iwantmyatv/wiki/ZFC39)**  
 
 # Parts Links  
 
