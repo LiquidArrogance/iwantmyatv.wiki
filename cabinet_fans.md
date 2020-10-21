@@ -4,7 +4,7 @@ I went with the Arctic P12 PWM PST CO Fans.  I wanted PWM so I could use a therm
 
 ![](https://raw.githubusercontent.com/LiquidArrogance/iwantmyatv/main/photos/10.21.20_fans/IMG_20201021_104814.jpg) 
 
-I looked at all kinds of exotic mounting options including [these unsightly monstrosities](https://www.aliexpress.com/item/33050088030.html) from Ali.  Ultimately I decided on a little more budget little more DIY option.  I found [these aluminum extrusion corner brackets](https://www.amazon.com/gp/product/B01L698QOU) on Amazon with measurements close enough to the fans' mounting holes that I was confident I could make them work. 
+I looked at all kinds of exotic mounting options including [these unsightly monstrosities](https://www.aliexpress.com/item/33050088030.html) from Ali.  Ultimately I decided on a little more budget / little more DIY option.  I found [these aluminum extrusion corner brackets](https://www.amazon.com/gp/product/B01L698QOU) on Amazon with measurements close enough to the fans' mounting holes that I was confident I could make them work. 
 
 They have these little nubs meant to be fitted into the aluminum extrusion track they're designed for, but nothing a lil' kiss on the belt sander can't fix.  (Or a little extra effort with a file or a table and a piece of sandpaper if that's what you're working with).  
 
