@@ -1,6 +1,6 @@
 # Cabinet Build Fans
 
-I went with the Arctic P12 PWM PST CO Fans.  I wanted PWM so I could use a thermal controller and allow for very low speeds.  Arctic a favorite no-nonsense budget option.  Yes, these fans are pressure optimized but they move enough air and I'm using enough of them that I don't think it matters.  Avoid the 'FST' models -- tempting because they're cheaper but the motors are not as good.  Arctic's 'PST' inclusion on their PWM fans is nice (in a nutshell they're pre-wired for daisy-chaining which is exactly what I needed).  I opted for the CO (continuous operation) models which use bearings meant to be operated... well.. continuously.  
+I went with the Arctic P12 PWM PST CO Fans.  I wanted PWM so I could use a thermal controller and allow for very low speeds.  Arctic is a favorite no-nonsense budget option.  Yes, these fans are pressure optimized but they move enough air and I'm using enough of them that I don't think it matters.  Avoid the 'FST' models -- tempting because they're cheaper but the motors are not as good.  Arctic's 'PST' inclusion on their PWM fans is nice (in a nutshell they're pre-wired for daisy-chaining which is exactly what I needed).  I opted for the CO (continuous operation) models which use bearings meant to be operated... well.. continuously.  
 
 ![](https://raw.githubusercontent.com/LiquidArrogance/iwantmyatv/main/photos/10.21.20_fans/IMG_20201021_104814.jpg) 
 
