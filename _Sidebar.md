@@ -7,6 +7,7 @@
 # Cabinet Build
 
 **[Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)**  
+**[Fan Controller](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fan_controller)**  
 
 # Wins
 **Dedicated 5v power supply**  
