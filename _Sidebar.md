@@ -1,7 +1,7 @@
 # Progression
 
 **[April 2020](https://github.com/LiquidArrogance/iwantmyatv/wiki/april_2020)**  
-**June 2020**  
+**[June 2020](https://github.com/LiquidArrogance/iwantmyatv/wiki/june_2020)**  
 **July 2020**  
 
 # Cabinet Build
