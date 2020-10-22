@@ -6,7 +6,7 @@
 
 # Cabinet Build
 
-**[The Plan](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_plan)
+**[The Plan](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_plan)**  
 **[Fans](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)**  
 **[Fan Controller](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fan_controller)**  
 
