@@ -4,7 +4,7 @@ Inevitably I see some of these same folks start amassing the cheapest power stri
 
 ![](https://raw.githubusercontent.com/LiquidArrogance/iwantmyatv/main/photos/mean_well/overloaded-outlet-strip-1030x579.jpg)  
 
-These folks *feel* safe because they're using all off-the-shelf components so they don't leave a comfort zone... but the reality is the more power strips you have, and the more wall chargers you use, the more **AC high voltage** points of failure you're creating.  By comparison, you can safely 30 or more ATVs off of one DC power supply with *ONE* high voltage wall plug.
+These folks *feel* safe because they're using all off-the-shelf components so they don't leave their comfort zone... but the reality is the more power strips you have, and the more wall chargers you use, the more **AC high voltage** points of failure you're creating.  By comparison, you can safely 30 or more ATVs off of one DC power supply with *ONE* high voltage wall plug.
 
 There are almost no legitimate circumstances in which you could convince me that it makes more sense to run USB or factory power cables to these things if you run more than five devices.  Yet almost no one does it. 
 
